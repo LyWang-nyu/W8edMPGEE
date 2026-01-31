@@ -1,0 +1,21 @@
+# Standard R Gitignore
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Rapp.history
+.DS_Store
+
+# Package build files
+/*.tar.gz
+/*.zip
+/man/*.Rd
+
+# Gemini/Agentic artifacts
+.gemini/
+brain/
+scratch/
+W8edMPGEE_construction_012626/
+
+# Package checks
+/*.Rcheck/

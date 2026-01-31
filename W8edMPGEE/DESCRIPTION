@@ -1,0 +1,23 @@
+Package: W8edMPGEE
+Title: Two-Stage Cluster Weighted GEE for Informative Cluster Sizes
+Version: 0.1.0
+Authors@R: 
+    person("Rowan", "Wang", , "lw3724@nyu.edu", role = c("aut", "cre"),
+           comment = c(ORCID = "YOUR-ORCID-ID"))
+Description: Implements a two-stage weighted Generalized Estimating Equations (GEE) 
+    approach to handle informative cluster sizes in longitudinal or clustered 
+    data analysis. The first stage estimates correlation parameters, and the 
+    second stage applies inverse cluster-size weights to ensure consistency 
+    under informativeness.
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.2.3
+Depends: 
+    R (>= 4.0.0)
+Imports: 
+    geepack,
+    stats
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
